@@ -55,5 +55,5 @@ Only escalate to P0 when the issue is active now and delay materially increases 
 
 ### Current rules
 - Triage happens daily
-- High severity should be addressed first
+- Highest priority should be addressed first (P0/P1 ahead of P2/P3)
 - Every ticket gets both a Severity and a Priority
