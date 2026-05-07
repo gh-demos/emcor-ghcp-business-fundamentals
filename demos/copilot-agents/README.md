@@ -32,7 +32,28 @@ We currently triage support tickets using Severity only.
 - Medium means a meaningful user impact but workarounds exist
 - High means blocks key workflows or causes data loss
 
+### Priority levels
+- P0 means active outage, ongoing data loss, or a critical security issue that needs immediate action
+- P1 means a major customer-impacting problem in a core workflow that should be worked next
+- P2 means a standard bug or degraded experience that should be handled in normal sprint work
+- P3 means a minor issue, edge case, or polish item that can wait behind higher priorities
+
+### Default Severity to Priority
+| Severity | Default Priority |
+| --- | --- |
+| High | P1 |
+| Medium | P2 |
+| Low | P3 |
+
+Escalate to P0 only when the issue is actively happening now and every hour of delay materially increases impact.
+
+### How to triage in 60 seconds
+1. Confirm the severity based on customer impact and whether a workaround exists
+2. Assign the default priority from the table above
+3. Raise to P0 if there is an active outage, active data loss, or a live security incident
+4. Add the owner or next team and leave one sentence explaining the priority choice
+
 ### Current rules
 - Triage happens daily
 - High severity should be addressed first
-- We do not currently define priority labels, default ownership, or a fast triage checklist
+- Every ticket gets both a Severity and a Priority
